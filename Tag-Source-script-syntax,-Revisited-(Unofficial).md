@@ -1,25 +1,25 @@
 
 ## Script overview
-Mostly, you will describe three sections below to implement a tag source of the service you want to use.
+Mostly, you will describe **three** sections below to implement a tag source of the service you want to use.
 
-1. Script properties    
+1. **Script properties**    
 This section contains,
    - Name
    - Search/album URLs to fetch the information
    - Character encoding of the HTML/JSON document to be fetched
 
-2. `ParserScriptIndex` (optional)    
+2. **`ParserScriptIndex`** (optional)    
 Script to parse a search result from search index URL with search keyword (as name suggests).
    * If you want to fetch album information (or call `ParserScriptAlbum`) directly without `ParserScriptIndex`,
       - Do not define the `IndexURL` property
       - In this case, search keyword (`SearchBy`) will be appended after `AlbumUrl` when fecthing an album information.
 
-3. `ParserScriptAlbum`  
+3. **`ParserScriptAlbum`**  
 Script to parse a fetched result from album information URL (as name suggests).
 
 
 ## `Properties` in script properties
-* Wrap the property name with brackets ('[ ]')
+* Wrap the property name with brackets (`[ ]`)
 
 |Property      |Description       |
 |--------------|------------------|
@@ -32,7 +32,7 @@ Script to parse a fetched result from album information URL (as name suggests).
 |SearchBy      |Formatted string to be used as '%s' in "IndexUrl", e.g. "%title%"|
 |Encoding      |One of {`url-utf-8`, '', '', ''}|
 |UserAgent     |`0` or `(undefined)` -> "Mozilla/5.0 (compatible)", `1` -> "Mp3tag/\<version\>"|
-|*NOTE*        |*: required|
+|(*: required) ||
 
 ### About `AlbumUrl`
 
@@ -62,6 +62,7 @@ TODO
 
 ## Pitfall
 
-* `endif` must be in lower case! [ref](https://community.mp3tag.de/t/script-stops-when-if-branch-on-negativ-condition/13581/5)
-* In Windows, newline should be `CR+LF` (`\r\n`), not just `LF` (`\n`)
-* If you want to show multiple tracks from `ParserScriptAlbum`, do not make the last `SayOutput` with an empty or a single one
+* The keyword **`endif`** must be in lower case! [ref](https://community.mp3tag.de/t/script-stops-when-if-branch-on-negativ-condition/13581/5)
+* In Windows, **newline** should be **`CR+LF` (`\r\n`)**, not just `LF` (`\n`)
+* If you want to **show multiple tracks** from `ParserScriptAlbum`, make sure the last `SayOutput` says **multiple** items   
+  (e.g. `Now,We|Cameo|Aya|...`, rather than single one `Now,We` or empty one ``)
