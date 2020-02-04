@@ -81,7 +81,7 @@ https://peng.soo/rocks
 ```
 
 
-### Example 1
+### Definitions Example 1
 ```
 [Name]=Bugs / Search for track title
 [BasedOn]=https://music.bugs.co.kr
@@ -93,7 +93,7 @@ https://peng.soo/rocks
 [Encoding]=url-utf-8
 ```
 
-### Example 2 without `ParserScriptIndex`
+### Definitions Example 2 without `ParserScriptIndex`
 ```
 [Name]=Bugs / Track ID to lyric
 [BasedOn]=https://music.bugs.co.kr
