@@ -25,7 +25,7 @@ Finally, you will write the script to parse a fetched result from album informat
 ## `Properties` in script properties
 * Wrap the property name with brackets (`[ ]`)
 * '#' character in `Name` will make submenu
-  * e.g. `Bugs#Search album...` will make `Search album...` subcommand under `Bugs` menu item.
+  * e.g. `Bugs#Search` will make `Search` subcommand under `Bugs` menu item.
 
 |Property      |Description       |
 |--------------|------------------|
