@@ -55,7 +55,9 @@ If the description file contains below definitions but not contains `IndexURL`,
 ```
 
 If your `album` tag has `rocks`, then Mp3tag will get the album information page from below URL:   
-```https://peng.soo/rocks```
+```
+https://peng.soo/rocks
+```
 
 
 #### `IndexURL` and `ParserScriptIndex` was stated
@@ -69,10 +71,14 @@ If the description file contains below definitions,
 ```
 
 If you choose one of the item returned from `ParserScriptIndex`, and that item has below index string,   
-```rocks|...(omitted)```
+```
+rocks|...(omitted)
+```
 
 "rocks" will be fetched as `%_url%`, then Mp3tag will get the album information page from below URL:   
-```https://peng.soo/rocks```
+```
+https://peng.soo/rocks
+```
 
 
 ### Example 1
