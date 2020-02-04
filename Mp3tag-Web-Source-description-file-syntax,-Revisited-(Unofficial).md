@@ -24,11 +24,12 @@ Finally, you will write the script to parse a fetched result from album informat
 
 ## `Properties` in script properties
 * Wrap the property name with brackets (`[ ]`)
-
+* '#' character in `Name` will make submenu
+  * e.g. `Bugs#Search album...` will make `Search album...` subcommand under `Bugs` menu item.
 
 |Property      |Description       |
 |--------------|------------------|
-|Name*         |(as name suggests)|
+|Name*         |As name suggests.|
 |BasedOn       |Just for reference, not effective in functioning|
 |IndexUrl      |Url to fetch the search result. `%s` will be replaced with `SearchBy` formatted string|
 |AlbumUrl*     |Url to fetch the album information. The appended string will be differ, see below.|
