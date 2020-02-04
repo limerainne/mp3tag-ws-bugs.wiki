@@ -44,27 +44,35 @@ Finally, you will write the script to parse a fetched result from album informat
 At the end of `AlbumUrl`, below parameter string will be appended to fetch the required data.
 > ❔ From my knowledge, you cannot put the parameter between the `AlbumUrl` string, unlike you did for `IndexUrl` with `%s` placeholder. It seems that you have to make the `ParserScriptIndex` script returns the parameter for target album and url string after the position you want to put the parameter in.
 
-#### `ParserScriptIndex` was not stated
+#### `IndexURL` and `ParserScriptIndex` was not stated
 The `SearchBy` formatted string will become the parameter to be appended.
+
+##### Example
+If the description file contains below definitions but not contains `IndexURL`,
 ```
 [AlbumUrl]=https://peng.soo/
 [SearchBy]=%album%
-
-If your `album` tag has `rocks`, then Mp3tag will get the album information page from below URL:
-https://peng.soo/rocks
 ```
 
-#### `ParserScriptIndex` was stated
+If your `album` tag has `rocks`, then Mp3tag will get the album information page from below URL:   
+```https://peng.soo/rocks```
+
+
+#### `IndexURL` and `ParserScriptIndex` was stated
 The `%_url%` defined in the `IndexFormat` will be appended to your `AlbumUrl`.
+
+##### Example
+If the description file contains below definitions,
 ```
 [AlbumUrl]=https://peng.soo/
 [IndexFormat]=%_url%|...(omitted)
-
-If you choose one of the item returned from `ParserScriptIndex`, and that item has below index string,
-`rocks|...(omitted)`
-"rocks" will be fetched as `%_url%`, then Mp3tag will get the album information page from below URL:
-https://peng.soo/rocks
 ```
+
+If you choose one of the item returned from `ParserScriptIndex`, and that item has below index string,   
+```rocks|...(omitted)```
+
+"rocks" will be fetched as `%_url%`, then Mp3tag will get the album information page from below URL:   
+```https://peng.soo/rocks```
 
 
 ### Example 1
